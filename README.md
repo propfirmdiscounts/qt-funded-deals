@@ -1,6 +1,6 @@
 # QT Funded Discount Code, Deals History & Dataset
 
-As of December 2026, the verified QT Funded discount code is PFDDEAL — 50% OFF, which can be applied on the checkout page anytime. The newest is "60% Off Plus a Free Same-Size Account".
+As of December 2026, the verified QT Funded discount code is PFDDEAL — 50% OFF, which can be applied on the checkout page anytime. The newest is "75% Off Every Account, Two-Step Priced".
 
 > At QT Funded, innovation meets opportunity in the trading industry. We empower traders—whether beginners or seasoned professionals—with cutting-edge tools, industry-leading platforms, and a vibrant community dedicated to trading success. Our comprehensive evaluation models are designed to identify and nurture top talent, offering traders the chance to showcase their skills and secure funding.
 > We provide a range of challenges, including 1-step, 2-step, and 3-step evaluations, with funding options from $10,000 to $200,000. Each challenge is tailored to help traders demonstrate their abilities while gaining the confidence needed to navigate the markets effectively.
@@ -11,7 +11,7 @@ As of December 2026, the verified QT Funded discount code is PFDDEAL — 50% OFF
 - Code: PFDDEAL
 - Discount: 50% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Valid: Standing code — no published expiry date
-- Last deal published: 2026-11-16
+- Last deal published: 2026-12-01
 - Trustpilot: [3.4/5 (13419 reviews)](https://www.trustpilot.com/review/quanttekel.com)
 - GitHub repository: [QT Funded Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/qt-funded-deals)
 - Activate: [Activate QT Funded Discount Code](https://propfirmdiscount.com/go/qtfunded)
@@ -19,15 +19,14 @@ As of December 2026, the verified QT Funded discount code is PFDDEAL — 50% OFF
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 - Code record: [QT Funded API Record](https://propfirmdiscount.com/api/prop-firm-codes/)
 
-## Latest QT Funded deal: 60% Off Plus a Free Same-Size Account
+## Latest QT Funded deal: 75% Off Every Account, Two-Step Priced
 
-- Published: 2026-11-16
+- Published: 2026-12-01
 - Offer ends: Limited time
-- Offer: 60% off
-- Event: Black Friday
-- Scope: All Plans
+- Offer: 75% off
+- Scope: All Accounts
 - Code: this deal carries its own limited-time campaign code, shown on the deal page below
-- Deal page: [QT Funded Deal Page](https://propfirmdiscount.com/deals/qt-funded/qt-funded-black-friday-60-off-free-account/)
+- Deal page: [QT Funded Deal Page](https://propfirmdiscount.com/deals/qt-funded/qt-funded-75-off-all-accounts/)
 
 ## QT Funded Discount Code & Deals History FAQ
 
@@ -41,18 +40,19 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current QT Funded deal?**
 
-**60% Off Plus a Free Same-Size Account** — published 2026-11-16. Offer ends: Limited time. The offer is 60% off.
+**75% Off Every Account, Two-Step Priced** — published 2026-12-01. Offer ends: Limited time. The offer is 75% off.
 
 ---
 
 ## QT Funded Deals History
 
-Total deals tracked: **66**
+Total deals tracked: **67**
 
-### 2026 (43 deals)
+### 2026 (44 deals)
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
+| 2026-12-01 | QT Funded: 75% Off Every Account, Two-Step Priced | 75% off | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/qt-funded/qt-funded-75-off-all-accounts/) |
 | 2026-11-16 | QT Funded: 60% Off Plus a Free Same-Size Account | 60% off | Limited time | Black Friday | [View Deal](https://propfirmdiscount.com/deals/qt-funded/qt-funded-black-friday-60-off-free-account/) |
 | 2026-11-16 | QT Funded: 75% Off All Plans for Black Friday | 75% off | Limited time | Black Friday | [View Deal](https://propfirmdiscount.com/deals/qt-funded/qt-funded-black-friday-75-off-all-plans/) |
 | 2026-11-10 | QT Funded: 55% Off Challenges + Free Account | 55% off | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/qt-funded/qt-funded-55-off-all-challenges-free-account/) |
