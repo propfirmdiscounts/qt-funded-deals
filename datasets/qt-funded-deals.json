@@ -1,5 +1,25 @@
 [
   {
+    "deal_id": 13592,
+    "title": "50% Off Evaluations, Second Account Free",
+    "offer_type": "coupon",
+    "discount_value": "50%",
+    "scope": [
+      "Evaluation Accounts, 1-Step Evaluations, 2-Step Evaluations, 3-Step Evaluations"
+    ],
+    "date_published": "2026-12-03",
+    "date_exp": "Limited time",
+    "event": null,
+    "last_verified": "2026-12-03",
+    "post_url": "https://propfirmdiscount.com/deals/qt-funded/qt-funded-50-off-evaluations-free-second-account/",
+    "prop_firm": "QT Funded",
+    "prop_firm_slug": "qt-funded",
+    "standing_code": "PFDDEAL",
+    "standing_discount": "50%",
+    "activation_link": "https://propfirmdiscount.com/go/qtfunded",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/qt-funded/"
+  },
+  {
     "deal_id": 13556,
     "title": "75% Off Every Account, Two-Step Priced",
     "offer_type": "coupon",
