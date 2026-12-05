@@ -54,10 +54,10 @@ Total deals tracked: **68**
 |---|---|---|---|---|---|
 | 2026-12-03 | QT Funded: 50% Off Evaluations, Second Account Free | 50% off | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/qt-funded/qt-funded-50-off-evaluations-free-second-account/) |
 | 2026-12-01 | QT Funded: 75% Off Every Account, Two-Step Priced | 75% off | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/qt-funded/qt-funded-75-off-all-accounts/) |
-| 2026-11-16 | QT Funded: 60% Off Plus a Free Same-Size Account | 60% off | Limited time | Black Friday | [View Deal](https://propfirmdiscount.com/deals/qt-funded/qt-funded-black-friday-60-off-free-account/) |
-| 2026-11-16 | QT Funded: 75% Off All Plans for Black Friday | 75% off | Limited time | Black Friday | [View Deal](https://propfirmdiscount.com/deals/qt-funded/qt-funded-black-friday-75-off-all-plans/) |
-| 2026-11-10 | QT Funded: 55% Off Challenges + Free Account | 55% off | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/qt-funded/qt-funded-55-off-all-challenges-free-account/) |
-| 2026-11-07 | QT Funded: 60% Off + Free Same-Size Account | 60% off | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/qt-funded/qt-funded-60-off-free-same-size-account/) |
+| 2026-11-16 | QT Funded: 60% Off Plus a Free Same-Size Account | 60% off | Ended | Black Friday | [View Deal](https://propfirmdiscount.com/deals/qt-funded/qt-funded-black-friday-60-off-free-account/) |
+| 2026-11-16 | QT Funded: 75% Off All Plans for Black Friday | 75% off | Ended | Black Friday | [View Deal](https://propfirmdiscount.com/deals/qt-funded/qt-funded-black-friday-75-off-all-plans/) |
+| 2026-11-10 | QT Funded: 55% Off Challenges + Free Account | 55% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/qt-funded/qt-funded-55-off-all-challenges-free-account/) |
+| 2026-11-07 | QT Funded: 60% Off + Free Same-Size Account | 60% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/qt-funded/qt-funded-60-off-free-same-size-account/) |
 | 2026-11-06 | QT Funded: Diwali 60% Off + Free Account + Payout Extra | 60% off | 2026-11-09 (ended) | Diwali | [View Deal](https://propfirmdiscount.com/deals/qt-funded/qt-funded-diwali-60-off-free-account/) |
 | 2026-11-04 | QT Funded: 60% Off All Accounts - Free Same-Size Account | 60% off | 2026-11-08 (ended) | — | [View Deal](https://propfirmdiscount.com/deals/qt-funded/qt-funded-60-off-all-accounts-free-account/) |
 | 2026-10-26 | QT Funded: 50% Off Halloween Entry With Second Account Free | 50% off | 2026-11-01 00:00 (ended) | Halloween | [View Deal](https://propfirmdiscount.com/deals/qt-funded/qt-funded-halloween-50-off-free-account/) |
