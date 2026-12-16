@@ -1,5 +1,25 @@
 [
   {
+    "deal_id": 13871,
+    "title": "QT Perps Entry At 35% Off",
+    "offer_type": "coupon",
+    "discount_value": "35%",
+    "scope": [
+      "Qt Perps $5K Simulated Account Evaluation Fee"
+    ],
+    "date_published": "2026-12-16",
+    "date_exp": "2026-12-31",
+    "event": null,
+    "last_verified": "2026-12-16",
+    "post_url": "https://propfirmdiscount.com/deals/qt-funded/qt-funded-qt-perps-35-off-5k-account/",
+    "prop_firm": "QT Funded",
+    "prop_firm_slug": "qt-funded",
+    "standing_code": "PFDDEAL",
+    "standing_discount": "50%",
+    "activation_link": "https://propfirmdiscount.com/go/qtfunded",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/qt-funded/"
+  },
+  {
     "deal_id": 13592,
     "title": "50% Off Evaluations, Second Account Free",
     "offer_type": "coupon",
