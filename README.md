@@ -2,9 +2,7 @@
 
 As of December 2026, the verified QT Funded discount code is PFDDEAL — 50% OFF, which can be applied on the checkout page anytime. The newest is "QT Perps Entry At 35% Off".
 
-> At QT Funded, innovation meets opportunity in the trading industry. We empower traders—whether beginners or seasoned professionals—with cutting-edge tools, industry-leading platforms, and a vibrant community dedicated to trading success. Our comprehensive evaluation models are designed to identify and nurture top talent, offering traders the chance to showcase their skills and secure funding.
-> We provide a range of challenges, including 1-step, 2-step, and 3-step evaluations, with funding options from $10,000 to $200,000. Each challenge is tailored to help traders demonstrate their abilities while gaining the confidence needed to navigate the markets effectively.
-> At QT Funded, our mission is to ensure a seamless trading experience. We equip our traders with the best tools and dedicated support at every step of their journey, from initial evaluation to ongoing trading. Join our community and take your trading to the next level with Quant Tekel, your trusted partner in achieving financial success. Whether you're aiming to start your trading career or elevate your existing skills, we are here to guide you towards realizing your trading potential.
+> QT Funded covers Forex, CFD and perpetuals, and this profile pairs company information and contact details with trader reviews and regular fees by market, account type and size. QT ONE, QT TWO, QT INSTANT and QT POWER evaluations form the core range, while QT One Perps adds simulated crypto perpetuals trading, each route listing profit target, drawdown, consistency and payout rules beside its entry fee. Current deals and discount codes are listed on the separate QT Funded deals page.
 >
 > — QT Funded, in its own description on [its Trustpilot profile](https://www.trustpilot.com/review/quanttekel.com)
 
