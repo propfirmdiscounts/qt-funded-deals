@@ -1,5 +1,25 @@
 [
   {
+    "deal_id": 14038,
+    "title": "December 60% Off, Free Second Account",
+    "offer_type": "coupon",
+    "discount_value": "60%",
+    "scope": [
+      "Challenges, December Offer, Choose 1 Code At Checkout"
+    ],
+    "date_published": "2026-12-17",
+    "date_exp": "Limited time",
+    "event": null,
+    "last_verified": "2026-12-17",
+    "post_url": "https://propfirmdiscount.com/deals/qt-funded/qt-funded-december-60-off-free-second-account/",
+    "prop_firm": "QT Funded",
+    "prop_firm_slug": "qt-funded",
+    "standing_code": "PFDDEAL",
+    "standing_discount": "50%",
+    "activation_link": "https://propfirmdiscount.com/go/qtfunded",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/qt-funded/"
+  },
+  {
     "deal_id": 13871,
     "title": "QT Perps Entry At 35% Off",
     "offer_type": "coupon",
