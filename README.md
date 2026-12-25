@@ -22,7 +22,7 @@ As of December 2026, the verified QT Funded discount code is PFDDEAL — 50% OFF
 ## Latest QT Funded deal: December 60% Off, Free Second Account
 
 - Published: 2026-12-17
-- Offer ends: Limited time
+- Offer ends: Ended
 - Offer: 60% off
 - Scope: Challenges, December Offer, Choose 1 Code At Checkout
 - Code: this deal carries its own limited-time campaign code, shown on the deal page below
@@ -40,7 +40,7 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current QT Funded deal?**
 
-**December 60% Off, Free Second Account** — published 2026-12-17. Offer ends: Limited time. The offer is 60% off.
+**December 60% Off, Free Second Account** — published 2026-12-17. Offer ends: Ended. The offer is 60% off.
 
 ---
 
@@ -52,7 +52,7 @@ Total deals tracked: **70**
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
-| 2026-12-17 | QT Funded: December 60% Off, Free Second Account | 60% off | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/qt-funded/qt-funded-december-60-off-free-second-account/) |
+| 2026-12-17 | QT Funded: December 60% Off, Free Second Account | 60% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/qt-funded/qt-funded-december-60-off-free-second-account/) |
 | 2026-12-16 | QT Funded: QT Perps Entry At 35% Off | 35% off | 2026-12-31 | — | [View Deal](https://propfirmdiscount.com/deals/qt-funded/qt-funded-qt-perps-35-off-5k-account/) |
 | 2026-12-03 | QT Funded: 50% Off Evaluations, Second Account Free | 50% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/qt-funded/qt-funded-50-off-evaluations-free-second-account/) |
 | 2026-12-01 | QT Funded: 75% Off Every Account, Two-Step Priced | 75% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/qt-funded/qt-funded-75-off-all-accounts/) |
