@@ -1,6 +1,6 @@
 # QT Funded Discount Code, Deals History & Dataset
 
-As of December 2026, the verified QT Funded discount code is PFDDEAL — 50% OFF, which can be applied on the checkout page anytime. The newest is "December 60% Off, Free Second Account".
+As of January 2027, the verified QT Funded discount code is PFDDEAL — 50% OFF, which can be applied on the checkout page anytime. The newest is "December 60% Off, Free Second Account".
 
 > At QT Funded, innovation meets opportunity in the trading industry. We empower traders—whether beginners or seasoned professionals—with cutting-edge tools, industry-leading platforms, and a vibrant community dedicated to trading success. Our comprehensive evaluation models are designed to identify and nurture top talent, offering traders the chance to showcase their skills and secure funding.
 > We provide a range of challenges, including 1-step, 2-step, and 3-step evaluations, with funding options from $10,000 to $200,000. Each challenge is tailored to help traders demonstrate their abilities while gaining the confidence needed to navigate the markets effectively.
@@ -53,7 +53,7 @@ Total deals tracked: **70**
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
 | 2026-12-17 | QT Funded: December 60% Off, Free Second Account | 60% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/qt-funded/qt-funded-december-60-off-free-second-account/) |
-| 2026-12-16 | QT Funded: QT Perps Entry At 35% Off | 35% off | 2026-12-31 | — | [View Deal](https://propfirmdiscount.com/deals/qt-funded/qt-funded-qt-perps-35-off-5k-account/) |
+| 2026-12-16 | QT Funded: QT Perps Entry At 35% Off | 35% off | 2026-12-31 (ended) | — | [View Deal](https://propfirmdiscount.com/deals/qt-funded/qt-funded-qt-perps-35-off-5k-account/) |
 | 2026-12-03 | QT Funded: 50% Off Evaluations, Second Account Free | 50% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/qt-funded/qt-funded-50-off-evaluations-free-second-account/) |
 | 2026-12-01 | QT Funded: 75% Off Every Account, Two-Step Priced | 75% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/qt-funded/qt-funded-75-off-all-accounts/) |
 | 2026-11-16 | QT Funded: 60% Off Plus a Free Same-Size Account | 60% off | Ended | Black Friday | [View Deal](https://propfirmdiscount.com/deals/qt-funded/qt-funded-black-friday-60-off-free-account/) |
